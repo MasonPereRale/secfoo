@@ -386,3 +386,11 @@ are open for contribution, and merged PRs earn points on the
 (10 / 6 / 3 for hard / medium / low issues; Bronze, Silver and Gold at 25, 50 and 100).
 
 <a href="https://github.com/secfoo-com/secfoo/blob/leaderboard/LEADERBOARD.md"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsecfoo-com%2Fsecfoo%2Fleaderboard%2Fbadge.json" alt="Hackathon leaderboard"></a>
+
+
+## Terms of Use
+This project is free for non-commercial study and personal use.
+Commercial licensing requires explicit written permission from the maintainer.
+Forking for personal learning is permitted.
+## Feedback
+Open an issue for questions.
